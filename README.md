@@ -32,7 +32,7 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
-| 宜宾人才发展集团 | 校招-四川省宜宾普拉斯包装材料有限公司-产品设计（工业设计）A000IV | 宜宾 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1209286.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
+| 宜宾人才发展集团 | 校招-四川省宜宾普拉斯包装材料有限公司-产品设计（工业设计）A000IV | 宜宾 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209286.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 | 北电数智 | 用户体验设计师 | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209382.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 | 蔚来 | 校招-产品体验设计师（UX/UI） | 上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209334.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 | 蔚来 | 校招-产品体验设计师（UX/UI） | 上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209103.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
@@ -43,17 +43,17 @@
 | 中国联通 | 多媒体交互开发工程师 | 北京 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192088.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 | 河南省视博电子 | UI设计师 | 郑州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188719.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 | 河南省视博电子 | UI设计师 | 郑州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188718.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
-| 字节跳动 | AI产品设计师（美学评测方向） - TikTok设计 | 上海、北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1180434.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
+| 字节跳动 | AI产品设计师（美学评测方向） - TikTok设计 | 上海、北京 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1180434.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 | 思特奇 | UE设计00161068 | 北京 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1201102.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 | 上海实业控股 | 工业包装设计(J13105) | 上海 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1176205.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 | 上海实业环境 | 工业包装设计(J13105) | 上海 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1176204.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
-| 上海医药 | 工业包装设计(J13105) | 上海 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1176187.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
-| 九号公司 | 助理用户体验设计师 | 北京 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1175727.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
+| 上海医药 | 工业包装设计(J13105) | 上海 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1176187.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
+| 九号公司 | 助理用户体验设计师 | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1175727.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 | 新华出版社 | 数字出版与视觉设计 | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171730.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 | 深圳华森建筑与工程设计顾问 | 信息技术 -数字创意产业（数字化方向） | 深圳 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1165701.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
-| 字节跳动 | AI产品设计师 - 集团信息系统 | 上海 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1163300.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
+| 字节跳动 | AI产品设计师 - 集团信息系统 | 上海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163300.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 | 舒华体育 | 平面视觉设计师 | 泉州 | 2026-11-22 | — | [投递](https://jinliqiuzhi.com/jobs/1162498.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
-| 绿源集团控股 | UI/UE设计师(J11352) | 金华 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158272.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
+| 绿源集团控股 | UI/UE设计师(J11352) | 金华 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1158272.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 
 ## 游戏设计
 
@@ -61,14 +61,14 @@
 |---|---|---|---|---|---|
 | 沐瞳科技 | 【2027届秋招】3D特效设计师-MOBA | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199286.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
 | 上海蛮啾网络科技 | 【27秋招】幻想生物原画设计师 | 上海 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1185559.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
-| 杭州聆曦网络科技 | 校招-特效原画设计师 | — | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1187749.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
+| 杭州聆曦网络科技 | 校招-特效原画设计师 | — | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1187749.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
 | 波克 | 2027届秋招-2D动作设计师（小游戏） | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1184106.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
 | 波克 | 2027届秋招-游戏UI设计师（小游戏） | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1184103.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
 | 波克 | 2027届秋招-2D特效设计师（小游戏） | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1184108.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
-| 波克 | 2027届校招-3D角色模型设计师（小游戏） | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183004.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
-| 飞鱼科技 | 2D动作 | 厦门 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1169359.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
-| 飞鱼科技 | 2D动作 | 厦门 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1169349.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
-| 三己文化传媒 | 游戏特效动画设计师 | 成都 | 2026-11-22 | — | [投递](https://jinliqiuzhi.com/jobs/1162735.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
+| 波克 | 2027届校招-3D角色模型设计师（小游戏） | 上海 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183004.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
+| 飞鱼科技 | 2D动作 | 厦门 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169359.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
+| 飞鱼科技 | 2D动作 | 厦门 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169349.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
+| 三己文化传媒 | 游戏特效动画设计师 | 成都 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1162735.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1) |
 
 ## 非视觉设计
 
@@ -76,11 +76,11 @@
 |---|---|---|---|---|---|
 | 南京银睿系统集成 | 外观设计师 | 南京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1200883.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E9%9D%9E%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1) |
 | 锦泓集团 | 陈列设计 | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1198346.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E9%9D%9E%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1) |
-| 零跑汽车 | 校招-外饰创意设计师(J18141) | 杭州、上海 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1190160.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E9%9D%9E%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1) |
-| 泰康 | 之家-总部-不动产研发设计师【2027届】(J90926) | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1173117.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E9%9D%9E%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1) |
+| 零跑汽车 | 校招-外饰创意设计师(J18141) | 杭州、上海 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1190160.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E9%9D%9E%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1) |
+| 泰康 | 之家-总部-不动产研发设计师【2027届】(J90926) | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173117.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E9%9D%9E%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1) |
 | 国金大厦发展 | 策展专员 | — | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171734.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E9%9D%9E%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1) |
 | 绿源集团 | 工业设计师(J11363) | 金华 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158262.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E9%9D%9E%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1) |
-| 国泰华盛 | 2027校招-服装设计(J10299) | 苏州 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1151101.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E9%9D%9E%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1) |
+| 国泰华盛 | 2027校招-服装设计(J10299) | 苏州 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1151101.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_campus&utm_content=%E9%9D%9E%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1) |
 
 ## 设计管理
 

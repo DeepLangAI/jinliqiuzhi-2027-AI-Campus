@@ -1,0 +1,2415 @@
+{
+  "updated": "2026-12-16",
+  "from": "2026-11-17",
+  "jobs": [
+    {
+      "id": 1209286,
+      "title": "校招-四川省宜宾普拉斯包装材料有限公司-产品设计（工业设计）A000IV",
+      "company": "宜宾人才发展集团有限公司",
+      "brand": "宜宾人才发展集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231553822743463184",
+      "status": "open",
+      "cities": [
+        "宜宾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "宜宾"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "3D设计师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "校招-四川省宜宾普拉斯包装材料有限公司-产品设计（工业设计）A000IV",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "产品设计基础理论知识",
+        "三维建模及渲染工具",
+        "创意设计",
+        "方案呈现"
+      ],
+      "posted_at": "2026-12-15T10:00:00",
+      "first_seen_at": "2026-12-15T19:24:46.141030",
+      "last_seen_at": "2026-12-15T19:26:50.556112"
+    },
+    {
+      "id": 1209382,
+      "title": "用户体验设计师",
+      "company": "北电数智",
+      "brand": "北电数智",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3DHM7A3g6bPdOPPf18DgIu.ico",
+      "company_tags": [
+        "unicorn",
+        "ai_startup"
+      ],
+      "url": "https://caz6yhvgk5z.jobs.feishu.cn/bedi/position/7719467112843479315/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UX/交互设计师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "工业设计",
+        "数字媒体艺术"
+      ],
+      "graduation_requirement": "本科及以上学历，工业设计、交互设计、数字媒体、人机交互等相关专业，2027 届应届毕业生。",
+      "major_requirement": "本科及以上学历，工业设计、交互设计、数字媒体、人机交互等相关专业，2027 届应届毕业生。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Figma、Axure、Sketch 等设计工具",
+        "完整的交互原型输出能力",
+        "基础的用户体验方法论",
+        "用户调研",
+        "可用性测试",
+        "信息架构设计流程",
+        "拆解复杂业务流程"
+      ],
+      "posted_at": "2026-12-15T01:55:19.892000",
+      "first_seen_at": "2026-12-15T19:28:03.429138",
+      "last_seen_at": "2026-12-15T19:29:24.888023"
+    },
+    {
+      "id": 1209334,
+      "title": "校招-产品体验设计师（UX/UI）",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7719459801482774822/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UX/交互设计师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工业设计",
+        "计算机类",
+        "视觉传达设计",
+        "数字媒体艺术"
+      ],
+      "graduation_requirement": "校招-产品体验设计师（UX/UI）\n25届/26届/27届毕业生，本科及以上学历。",
+      "major_requirement": "交互设计、工业设计、视觉传达、数字媒体、人机交互、计算机等相关专业优先；非相关专业但有完整作品集同样欢迎",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2025,
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "信息架构",
+        "交互逻辑",
+        "视觉基础",
+        "可用性验证",
+        "Figma 等主流设计工具",
+        "AI 工具",
+        "把复杂问题讲清楚的能力"
+      ],
+      "posted_at": "2026-12-15T01:27:26.376000",
+      "first_seen_at": "2026-12-15T19:25:12.257816",
+      "last_seen_at": "2026-12-15T19:39:37.485545"
+    },
+    {
+      "id": 1209103,
+      "title": "校招-产品体验设计师（UX/UI）",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7719459801482774822/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UX/交互设计师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工业设计",
+        "计算机类",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": "学历专业要求：25届/26届/27届毕业生，本科及以上学历。交互设计、工业设计、视觉传达、数字媒体、人机交互、计算机等相关专业优先；非相关专业但有完整作品集同样欢迎",
+      "major_requirement": "交互设计、工业设计、视觉传达、数字媒体、人机交互、计算机等相关专业优先；非相关专业但有完整作品集同样欢迎",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2025,
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "信息架构",
+        "交互逻辑",
+        "视觉基础",
+        "可用性验证",
+        "Figma 等主流设计工具",
+        "AI 工具",
+        "把复杂问题讲清楚的能力"
+      ],
+      "posted_at": "2026-12-15T01:27:26.376000",
+      "first_seen_at": "2026-12-15T19:24:12.027726",
+      "last_seen_at": "2026-12-15T20:21:59.371636"
+    },
+    {
+      "id": 1208257,
+      "title": "视觉设计工程师",
+      "company": "金发科技",
+      "brand": "金发科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/q8wwc2I9H811VNsNkAjmCK.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://kingfa.zhiye.com/campus/detail?jobAdId=fcb2f976-bd6f-4826-acf3-403d07786529",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "视觉设计师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "审美与创意能力",
+        "从概念到成品的视觉设计",
+        "主流设计软件",
+        "PPT 设计与信息可视化",
+        "将复杂技术、产品内容转化为清晰、专业视觉表达的能力",
+        "英语可作为工作语言（CET-6及以上或同等水平）",
+        "沟通协调能力"
+      ],
+      "posted_at": "2026-12-14T01:03:14",
+      "first_seen_at": "2026-12-14T21:42:24.086901",
+      "last_seen_at": "2026-12-15T21:48:32.968437"
+    },
+    {
+      "id": 1205767,
+      "title": "2027届校招-IP设计方向(J13531)",
+      "company": "蜜雪集团",
+      "brand": "蜜雪集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4eECt13WLclM1zlE9S298I7P.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://mxbc1997.zhiye.com/campus/detail?jobAdId=9ede0959-4f28-4049-8271-8df1c82aa407",
+      "status": "open",
+      "cities": [
+        "郑州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "郑州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "视觉设计师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [
+        "广告学",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": "2027届校招-IP设计方向(J13531)\n2027届本科及以上学历，广告、视觉传达相关专业",
+      "major_requirement": "2027届本科及以上学历，广告、视觉传达相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "手绘能力"
+      ],
+      "posted_at": "2026-12-10T05:38:01",
+      "first_seen_at": "2026-12-12T02:15:59.426385",
+      "last_seen_at": "2026-12-15T21:56:20.369299"
+    },
+    {
+      "id": 1200883,
+      "title": "外观设计师",
+      "company": "南京银睿系统集成有限公司",
+      "brand": "南京银睿系统集成",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230642710845854532",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "非视觉设计",
+      "category_l3": "工业设计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "相关设计软件（犀牛、KS、PS、AI）",
+        "手绘功底",
+        "效果图制作"
+      ],
+      "posted_at": "2026-12-09T16:00:00",
+      "first_seen_at": "2026-12-09T21:07:16.011474",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1201423,
+      "title": "AD03 用户体验设计工程师(J19379)",
+      "company": "迈瑞医疗",
+      "brand": "迈瑞医疗",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3UBc1G2LxvvR3AGR2N4bQlwu.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://mindray.zhiye.com/campus/detail?jobAdId=0923fd99-a04f-4907-8fb8-a72bef9b0d79",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UX/交互设计师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "工业设计",
+        "艺术设计学",
+        "数字媒体艺术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士学历，艺术设计、交互设计、工业设计、人机交互、数字媒体等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "用户体验设计思维",
+        "交互设计能力",
+        "视觉设计基础",
+        "界面布局、信息层级、色彩、字体及视觉规范",
+        "Sketch",
+        "Mastergo",
+        "Photoshop",
+        "Illustrator",
+        "AI设计工具使用经验",
+        "将AI融入设计流程",
+        "英语阅读及沟通能力"
+      ],
+      "posted_at": "2026-12-09T06:53:48",
+      "first_seen_at": "2026-12-09T22:07:44.439368",
+      "last_seen_at": "2026-12-15T22:00:48.124711"
+    },
+    {
+      "id": 1199286,
+      "title": "【2027届秋招】3D特效设计师-MOBA",
+      "company": "沐瞳科技",
+      "brand": "沐瞳科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1UegPk30bUTW2Ch7pr24GYj8.png",
+      "company_tags": [],
+      "url": "https://moonton.jobs.feishu.cn/campus/position/7717190230101887270/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "游戏设计",
+      "category_l3": "游戏特效",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "【2027届秋招】3D特效设计师-MOBA",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有特效制作方面经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "游戏特效基础知识",
+        "AE",
+        "PS",
+        "Unity",
+        "Blender",
+        "Max"
+      ],
+      "posted_at": "2026-12-08T22:43:53.187000",
+      "first_seen_at": "2026-12-09T19:29:38.326840",
+      "last_seen_at": "2026-12-15T19:21:30.394246"
+    },
+    {
+      "id": 1198346,
+      "title": "陈列设计",
+      "company": "锦泓集团",
+      "brand": "锦泓集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4eiY9S3FWU2j3EJpTdjPsWp.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/vgrass/168699#/job/6af288dc-afaa-40e2-960d-0cf4ea095fca",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "非视觉设计",
+      "category_l3": "陈列设计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "艺术学理论类",
+        "设计学类"
+      ],
+      "graduation_requirement": "2027 届毕业生，本科及以上学历，艺术类、设计类等相关专业",
+      "major_requirement": "2027 届毕业生，本科及以上学历，艺术类、设计类等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Photoshop",
+        "Illustrator",
+        "3Dmax",
+        "OFFICE 软件",
+        "良好美术功底",
+        "流行趋势、色彩选择有很好的感悟性",
+        "趋势洞察力"
+      ],
+      "posted_at": "2026-12-08T06:40:20",
+      "first_seen_at": "2026-12-08T20:46:36.187601",
+      "last_seen_at": "2026-12-15T20:46:23.232242"
+    },
+    {
+      "id": 1193941,
+      "title": "视觉设计师(J12245)",
+      "company": "飞速创新",
+      "brand": "飞速创新",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44eZQY477CeO40onlZ2P6o2c.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://feisu.zhiye.com/campus/detail?jobAdId=b7c025cc-36d4-4f39-af72-efc6e96b7bf7",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "视觉设计师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "艺术设计学",
+        "视觉传达设计",
+        "数字媒体艺术"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "本科及以上学历，艺术设计、视觉传达、平面设计、数字媒体艺术等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 7000,
+      "skills": [
+        "版式、构图、色彩能力",
+        "Photoshop",
+        "illustrator",
+        "MasterGo",
+        "图片生成",
+        "Lora模型训练"
+      ],
+      "posted_at": "2026-12-05T02:29:48",
+      "first_seen_at": "2026-12-05T20:23:54.598305",
+      "last_seen_at": "2026-12-15T21:08:52.013849"
+    },
+    {
+      "id": 1192088,
+      "title": "多媒体交互开发工程师",
+      "company": "中国联合网络通信有限公司软件研究院",
+      "brand": "中国联通",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229920626280760151",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UX/交互设计师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "计算机类",
+        "数字媒体技术",
+        "数字媒体艺术"
+      ],
+      "graduation_requirement": "硕士研究生及以上应届毕业生",
+      "major_requirement": "计算机相关专业、数字媒体艺术、数字媒体技术、交互设计等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Unity",
+        "Cinema 4D",
+        "Photoshop",
+        "Illustrator",
+        "After Effects",
+        "Premiere",
+        "Figma",
+        "剪映",
+        "Unity开发",
+        "信息架构及原型开发",
+        "交互设计基础",
+        "视频剪辑",
+        "审美素养与创意构思能力",
+        "视觉风格、色彩搭配与版式布局"
+      ],
+      "posted_at": "2026-12-04T03:36:12",
+      "first_seen_at": "2026-12-04T19:28:51.953735",
+      "last_seen_at": "2026-12-15T19:22:22.750684"
+    },
+    {
+      "id": 1190160,
+      "title": "校招-外饰创意设计师(J18141)",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=305b158b-b9bf-4577-8384-255a6a374e7c",
+      "status": "open",
+      "cities": [
+        "杭州",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "非视觉设计",
+      "category_l3": "工业设计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工业设计"
+      ],
+      "graduation_requirement": "校招-外饰创意设计师(J18141)",
+      "major_requirement": "本科及以上学历，工业设计及交通工具设计专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "手绘功底",
+        "绘图软件",
+        "设计软件的基础操作",
+        "创意能力"
+      ],
+      "posted_at": "2026-12-03T09:07:22",
+      "first_seen_at": "2026-12-03T18:37:07.263072",
+      "last_seen_at": "2026-12-15T21:44:20.047663"
+    },
+    {
+      "id": 1185559,
+      "title": "【27秋招】幻想生物原画设计师",
+      "company": "上海蛮啾网络科技有限公司",
+      "brand": "上海蛮啾网络科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PFepe3KObc61awxMv2a2rpB.ico",
+      "company_tags": [],
+      "url": "https://ooia5293gn.jobs.feishu.cn/campus/position/7715055536723511588/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "游戏设计",
+      "category_l3": "游戏角色",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "【27秋招】幻想生物原画设计师",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "审美",
+        "设计的节奏和对比疏密",
+        "绘画功底",
+        "创新力",
+        "传统日系幻想生物作品极其风格",
+        "PS",
+        "SAI",
+        "数码绘制软件"
+      ],
+      "posted_at": "2026-12-03T04:42:02.129000",
+      "first_seen_at": "2026-12-03T16:27:47.041132",
+      "last_seen_at": "2026-12-15T19:21:15.894173"
+    },
+    {
+      "id": 1187749,
+      "title": "校招-特效原画设计师",
+      "company": "杭州聆曦网络科技有限公司",
+      "brand": "杭州聆曦网络科技",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/lingxihz/135942#/job/10b33569-893f-4e16-a6fe-a04079149689",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "游戏设计",
+      "category_l3": "游戏动作",
+      "education_min": null,
+      "years_min": null,
+      "years_max": 1,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "动画",
+        "美术学类"
+      ],
+      "graduation_requirement": "应届毕业生或毕业1年内",
+      "major_requirement": "应届毕业生或毕业1年内，动画、美术、数字媒体、游戏设计等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Spine、Flash、Cocos Studio等动画软件",
+        "动画设计基础",
+        "人物、动物的肢体动作和运动节奏",
+        "动作类游戏",
+        "游戏动作打击感"
+      ],
+      "posted_at": "2026-12-02T09:33:31",
+      "first_seen_at": "2026-12-03T17:48:29.537310",
+      "last_seen_at": "2026-12-15T20:08:56.196661"
+    },
+    {
+      "id": 1184106,
+      "title": "2027届秋招-2D动作设计师（小游戏）",
+      "company": "波克",
+      "brand": "波克",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://boke.jobs.feishu.cn/581609/position/7714289260330092809/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "游戏设计",
+      "category_l3": "游戏动作",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届秋招-2D动作设计师（小游戏）",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "动态审美感",
+        "动作原理",
+        "运动规律",
+        "Spine",
+        "AE",
+        "3D动画制作",
+        "游戏spine动画",
+        "国风及欧卡风格表现"
+      ],
+      "posted_at": "2026-12-01T03:09:02.720000",
+      "first_seen_at": "2026-12-03T16:05:18.642981",
+      "last_seen_at": "2026-12-15T19:05:48.228222"
+    },
+    {
+      "id": 1184103,
+      "title": "2027届秋招-游戏UI设计师（小游戏）",
+      "company": "波克",
+      "brand": "波克",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://boke.jobs.feishu.cn/581609/position/7714289366159870251/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "游戏设计",
+      "category_l3": "游戏UI设计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "艺术学"
+      ],
+      "graduation_requirement": "2027届秋招-游戏UI设计师（小游戏）\n本科及以上学历，油画、游戏设计、动画设计相关专业，八大美院优先，应届毕业优先;",
+      "major_requirement": "本科及以上学历，油画、游戏设计、动画设计相关专业，八大美院优先，应届毕业优先;",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "国风、欧卡风格视觉表达",
+        "PS",
+        "手绘能力"
+      ],
+      "posted_at": "2026-12-01T03:06:43.752000",
+      "first_seen_at": "2026-12-03T16:05:18.642981",
+      "last_seen_at": "2026-12-15T19:05:48.228222"
+    },
+    {
+      "id": 1184108,
+      "title": "2027届秋招-2D特效设计师（小游戏）",
+      "company": "波克",
+      "brand": "波克",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://boke.jobs.feishu.cn/581609/position/7714286756086565170/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "游戏设计",
+      "category_l3": "游戏特效",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届秋招-2D特效设计师（小游戏）",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "国风和欧卡特效表现形式",
+        "3D特效",
+        "AE",
+        "PS",
+        "Flash",
+        "DragonBones",
+        "手绘能力"
+      ],
+      "posted_at": "2026-12-01T02:57:17.013000",
+      "first_seen_at": "2026-12-03T16:05:18.642981",
+      "last_seen_at": "2026-12-15T19:05:48.228222"
+    },
+    {
+      "id": 1188719,
+      "title": "UI设计师",
+      "company": "河南省视博电子股份有限公司",
+      "brand": "河南省视博电子",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1cSuHNu1uM73Fc2z22LJOHz.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229504718609584120",
+      "status": "open",
+      "cities": [
+        "郑州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "郑州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UI设计师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "设计学类",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": "应届本科及以上学历，视觉传达、设计类相关专业。",
+      "major_requirement": "应届本科及以上学历，视觉传达、设计类相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "Photoshop",
+        "Illustrator",
+        "Figma",
+        "Sketch",
+        "审美能力与设计功底"
+      ],
+      "posted_at": "2026-11-30T16:00:00",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1188718,
+      "title": "UI设计师",
+      "company": "河南省视博电子股份有限公司",
+      "brand": "河南省视博电子",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1cSuHNu1uM73Fc2z22LJOHz.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229504808636125176",
+      "status": "open",
+      "cities": [
+        "郑州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "郑州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UI设计师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "设计学类",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": "应届本科及以上学历，视觉传达、设计类相关专业。",
+      "major_requirement": "视觉传达、设计类相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "Photoshop",
+        "Illustrator",
+        "Figma",
+        "Sketch",
+        "审美能力与设计功底"
+      ],
+      "posted_at": "2026-11-30T16:00:00",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1180434,
+      "title": "AI产品设计师（美学评测方向） - TikTok设计",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7713882911276288309/detail",
+      "status": "open",
+      "cities": [
+        "上海",
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UX/交互设计师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "美术学类",
+        "设计学类"
+      ],
+      "graduation_requirement": "2027届获得本科及以上学历，美术、设计、人机交互等相关专业优先考虑；",
+      "major_requirement": "美术、设计、人机交互等相关专业优先考虑",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "视觉审美",
+        "设计判断转化为有依据、可复核的评分标准",
+        "Vibe coding"
+      ],
+      "posted_at": "2026-11-30T08:53:37.232000",
+      "first_seen_at": "2026-11-30T19:00:18.141420",
+      "last_seen_at": "2026-12-15T19:12:29.820189"
+    },
+    {
+      "id": 1183004,
+      "title": "2027届校招-3D角色模型设计师（小游戏）",
+      "company": "波克",
+      "brand": "波克",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://boke.jobs.feishu.cn/581609/position/7713879812361013547/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "游戏设计",
+      "category_l3": "游戏角色",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届校招-3D角色模型设计师（小游戏）",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有3D游戏项目开发经验优先",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "3DMax",
+        "MAYA",
+        "ZB",
+        "Substance Painter",
+        "MD",
+        "美术专业及审美能力"
+      ],
+      "posted_at": "2026-11-30T08:37:41.891000",
+      "first_seen_at": "2026-11-30T21:27:19.772806",
+      "last_seen_at": "2026-12-15T19:05:48.228222"
+    },
+    {
+      "id": 1201102,
+      "title": "UE设计00161068",
+      "company": "思特奇",
+      "brand": "思特奇",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://xyzp.myyule.com#/recruit/recruitDetail?dynamicId=2126246478712565760",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UX/交互设计师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Photoshop",
+        "Illustrator",
+        "ID",
+        "基本印前与线上输出规范"
+      ],
+      "posted_at": "2026-11-27T01:27:18",
+      "first_seen_at": "2026-12-09T21:24:57.568133",
+      "last_seen_at": "2026-12-15T19:53:15.197601"
+    },
+    {
+      "id": 1176205,
+      "title": "工业包装设计(J13105)",
+      "company": "上海实业控股",
+      "brand": "上海实业控股",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://siic.zhiye.com/campus/detail?jobAdId=b9fbbb80-548e-42f1-82dd-716d6e6e2a9b",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "包装设计",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [],
+      "majors": [
+        "包装工程",
+        "设计学类",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": "本科及以上学历，应届毕业生，设计、包装工程、视觉传达、电商设计等相关专业优先，有工业/制造业包装设计经验者优先。",
+      "major_requirement": "设计、包装工程、视觉传达、电商设计等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "CAD",
+        "PS",
+        "AI",
+        "网站/外贸平台后台操作",
+        "线上店铺搭建、装修、优化",
+        "电脑软硬件",
+        "各类办公工具",
+        "出口包装规范",
+        "物流运输标准"
+      ],
+      "posted_at": "2026-11-27T01:00:01.958212",
+      "first_seen_at": "2026-11-26T22:46:40.635418",
+      "last_seen_at": "2026-12-15T22:14:39.303044"
+    },
+    {
+      "id": 1176204,
+      "title": "工业包装设计(J13105)",
+      "company": "上海实业环境",
+      "brand": "上海实业环境",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/439x692zuJvT1Hfp6CfFsi3.jpg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://siic.zhiye.com/campus/detail?jobAdId=b9fbbb80-548e-42f1-82dd-716d6e6e2a9b",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "包装设计",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "包装工程",
+        "设计学类",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": "本科及以上学历，应届毕业生，设计、包装工程、视觉传达、电商设计等相关专业优先，有工业/制造业包装设计经验者优先。",
+      "major_requirement": "设计、包装工程、视觉传达、电商设计等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "CAD、PS、AI等设计工具",
+        "包装结构图、效果图、生产工艺文件",
+        "网站/外贸平台后台操作",
+        "搭建、装修、优化线上店铺",
+        "电脑软硬件及各类办公工具",
+        "出口包装规范、物流运输标准",
+        "英语能力"
+      ],
+      "posted_at": "2026-11-27T01:00:01.958212",
+      "first_seen_at": "2026-11-26T22:46:32.383345",
+      "last_seen_at": "2026-12-15T22:02:21.523940"
+    },
+    {
+      "id": 1176187,
+      "title": "工业包装设计(J13105)",
+      "company": "上海医药",
+      "brand": "上海医药",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/230d3dbee87d7e170144b8a99d72df69bfb3e96249f1ea44413b4d5488cbfeda.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://sph.zhiye.com/campus/detail?jobAdId=889a7896-2a37-4d62-8226-de290bfe764d",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "包装设计",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "包装工程",
+        "设计学类",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "设计、包装工程、视觉传达、电商设计等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "CAD",
+        "PS",
+        "AI",
+        "包装结构图",
+        "效果图",
+        "生产工艺文件",
+        "网站/外贸平台后台操作",
+        "独立搭建、装修、优化线上店铺",
+        "电脑软硬件",
+        "各类办公工具",
+        "英语能力",
+        "出口包装规范",
+        "物流运输标准"
+      ],
+      "posted_at": "2026-11-26T14:10:34",
+      "first_seen_at": "2026-11-26T22:39:10.723968",
+      "last_seen_at": "2026-12-15T22:14:19.749745"
+    },
+    {
+      "id": 1175727,
+      "title": "助理用户体验设计师",
+      "company": "九号公司",
+      "brand": "九号公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/ninebot/45627#/job/9b25dff2-84ac-4fd1-93f5-6c8e185dbfeb",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UX/交互设计师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "心理学",
+        "工业设计",
+        "视觉传达设计",
+        "数字媒体艺术"
+      ],
+      "graduation_requirement": "2026届本科及以上学历，交互设计、工业设计、视觉传达、数字媒体、心理学（人因工程/认知心理方向）等相关专业；",
+      "major_requirement": "交互设计、工业设计、视觉传达、数字媒体、心理学（人因工程/认知心理方向）等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Figma",
+        "主流UX/UI设计工具",
+        "交互设计思维",
+        "视觉审美",
+        "AI工具与能力",
+        "生成式设计",
+        "AI辅助原型搭建"
+      ],
+      "posted_at": "2026-11-26T11:44:17",
+      "first_seen_at": "2026-11-26T21:27:26.814118",
+      "last_seen_at": "2026-12-15T20:13:18.678006"
+    },
+    {
+      "id": 1173117,
+      "title": "之家-总部-不动产研发设计师【2027届】(J90926)",
+      "company": "泰康保险集团股份有限公司",
+      "brand": "泰康",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
+      "company_tags": [],
+      "url": "https://jobtaikang.zhiye.com/campus/detail?jobAdId=9eb378d7-0373-4996-9736-d96c4f48d3fb",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "非视觉设计",
+      "category_l3": "工业设计",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "环境设计"
+      ],
+      "graduation_requirement": "之家-总部-不动产研发设计师【2027届】(J90926)",
+      "major_requirement": "建筑设计、环境设计、环境艺术设计等相关专业",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AutoCAD、SketchUp等设计软件",
+        "手绘及数字建模能力"
+      ],
+      "posted_at": "2026-11-25T14:12:51",
+      "first_seen_at": "2026-11-25T21:57:55.351566",
+      "last_seen_at": "2026-12-15T21:04:34.887481"
+    },
+    {
+      "id": 1171734,
+      "title": "策展专员",
+      "company": "国金大厦发展有限公司",
+      "brand": "国金大厦发展",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://job.xinhua-news.cn/gw?jobID=958e8a69-160e-413e-bcb4-16e92712c76b",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "非视觉设计",
+      "category_l3": "展览/展示设计",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "文学",
+        "历史学",
+        "管理学",
+        "艺术学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "艺术学（13）\n管理学（12）\n历史学（06）\n文学（05）",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文字编辑与沟通能力",
+        "Excel",
+        "藏品管理软件",
+        "大学英语六级425分及以上",
+        "雅思6分及以上",
+        "托福85分及以上"
+      ],
+      "posted_at": "2026-11-25T00:00:00",
+      "first_seen_at": "2026-11-25T19:50:18.628620",
+      "last_seen_at": "2026-12-11T12:02:19.707543"
+    },
+    {
+      "id": 1171730,
+      "title": "数字出版与视觉设计",
+      "company": "新华出版社有限责任公司",
+      "brand": "新华出版社",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://job.xinhua-news.cn/gw?jobID=2eab89ac-6a58-4870-98a9-aad75aa1c7f2",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "平面设计",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "新闻传播学类",
+        "数字出版",
+        "计算机科学与技术",
+        "设计学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "出版（0553）\n新闻传播学（0503）\n新闻与传播（0552）\n设计（1357）\n设计学（1403）\n计算机科学与技术（0812）",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "大学英语六级425分及以上",
+        "雅思6分及以上",
+        "托福85分及以上"
+      ],
+      "posted_at": "2026-11-25T00:00:00",
+      "first_seen_at": "2026-11-25T19:50:18.628620",
+      "last_seen_at": "2026-12-11T12:02:22.606040"
+    },
+    {
+      "id": 1169359,
+      "title": "2D动作",
+      "company": "飞鱼科技",
+      "brand": "飞鱼科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1lkbCs27xl7g46OWfIuR3OR.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/feiyu/142123#/job/95afac11-65fe-4e5c-b012-1c37a5b7c104",
+      "status": "open",
+      "cities": [
+        "厦门"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "厦门"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "游戏设计",
+      "category_l3": "游戏动作",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "美术学类",
+        "设计学类",
+        "数字媒体艺术"
+      ],
+      "graduation_requirement": "2027秋招",
+      "major_requirement": "本科及以上学历，美术/设计/数字媒体等相关专业毕业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "审美与色感",
+        "spine和unity工作流程",
+        "解读系统功能的设计意图"
+      ],
+      "posted_at": "2026-11-24T15:54:48",
+      "first_seen_at": "2026-11-24T21:48:25.770668",
+      "last_seen_at": "2026-12-15T20:47:14.692000"
+    },
+    {
+      "id": 1169349,
+      "title": "2D动作",
+      "company": "飞鱼科技",
+      "brand": "飞鱼科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1lkbCs27xl7g46OWfIuR3OR.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/feiyu/142123#/job/95afac11-65fe-4e5c-b012-1c37a5b7c104",
+      "status": "open",
+      "cities": [
+        "厦门"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "厦门"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "游戏设计",
+      "category_l3": "游戏动作",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "美术学类",
+        "设计学类",
+        "游戏艺术设计"
+      ],
+      "graduation_requirement": "2027秋招",
+      "major_requirement": "本科及以上学历，美术/设计/数字媒体等相关专业毕业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "审美与色感",
+        "spine和unity工作流程",
+        "解读系统功能的设计意图"
+      ],
+      "posted_at": "2026-11-24T15:54:48",
+      "first_seen_at": "2026-11-24T21:47:57.172347",
+      "last_seen_at": "2026-12-15T19:41:48.831041"
+    },
+    {
+      "id": 1165701,
+      "title": "信息技术 -数字创意产业（数字化方向）",
+      "company": "深圳华森建筑与工程设计顾问有限公司",
+      "brand": "深圳华森建筑与工程设计顾问",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228366794992127364",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "3D设计师",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "计算机科学与技术",
+        "土木工程",
+        "建筑学",
+        "城乡规划",
+        "数字媒体艺术"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "硕士及以上学历，数字媒体艺术、建筑学、城乡规划、土木工程（BIM 方向）、计算机科学与技术等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4000,
+      "salary_max": 6000,
+      "skills": [
+        "三维建模",
+        "渲染基础",
+        "空间可视化制作能力"
+      ],
+      "posted_at": "2026-11-23T18:19:58",
+      "first_seen_at": "2026-11-23T21:41:54.204405",
+      "last_seen_at": "2026-12-15T19:27:56.903995"
+    },
+    {
+      "id": 1166110,
+      "title": "搭配师（27届管培生）",
+      "company": "欣贺股份",
+      "brand": "欣贺股份",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1nHej73irAY42R36763WZERt.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/xinhee/168514#/job/aa056553-c52e-4142-aa01-0fbbdf2d8fef",
+      "status": "open",
+      "cities": [
+        "厦门"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "厦门"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": null,
+      "category_l3": null,
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "搭配师（27届管培生）",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8,
+      "salary_max": 10,
+      "skills": [],
+      "posted_at": "2026-11-23T16:40:33",
+      "first_seen_at": "2026-11-23T22:05:48.416002",
+      "last_seen_at": "2026-12-15T20:47:36.218116"
+    },
+    {
+      "id": 1163300,
+      "title": "AI产品设计师 - 集团信息系统",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7711382775727261957/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UX/交互设计师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届获得本科及以上学历；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有一定B端产品的体验设计经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "B端产品的体验设计",
+        "基本任务流程和信息层级",
+        "AI工具辅助设计和原型制作"
+      ],
+      "posted_at": "2026-11-23T15:03:42.261000",
+      "first_seen_at": "2026-11-23T19:00:18.926095",
+      "last_seen_at": "2026-12-15T19:12:29.820189"
+    },
+    {
+      "id": 1162498,
+      "title": "平面视觉设计师",
+      "company": "舒华体育",
+      "brand": "舒华体育",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/shuhua/68312#/job/baf23645-8e15-406d-904e-b2de702dac35",
+      "status": "open",
+      "cities": [
+        "泉州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "泉州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "平面设计",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "工业设计",
+        "设计学类",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": "本科及以上学历，26年、27年毕业，工业设计、视觉传达设计等设计专业",
+      "major_requirement": "工业设计、视觉传达设计等设计专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "InDesign",
+        "Illustrator",
+        "PS"
+      ],
+      "posted_at": "2026-11-21T16:00:17",
+      "first_seen_at": "2026-11-21T21:52:46.489345",
+      "last_seen_at": "2026-12-15T20:26:02.880302"
+    },
+    {
+      "id": 1162735,
+      "title": "游戏特效动画设计师",
+      "company": "三己（成都）文化传媒有限公司",
+      "brand": "三己文化传媒",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2AGQ3M3YkRf714Oh9Z3L2pBj.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228061860501392533",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "游戏设计",
+      "category_l3": "游戏特效",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "计算机类",
+        "动画",
+        "美术学类"
+      ],
+      "graduation_requirement": "本岗位欢迎优秀应届毕业生前来应聘。",
+      "major_requirement": "专业不限，美术、计算机、动画相关专业优先；优秀者可放宽条件。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8000,
+      "skills": [],
+      "posted_at": "2026-11-21T15:50:52",
+      "first_seen_at": "2026-11-22T19:00:23.157948",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1158262,
+      "title": "工业设计师(J11363)",
+      "company": "绿源集团",
+      "brand": "绿源集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://luyuan.zhiye.com/campus/detail?jobAdId=d01b9809-c687-4d58-9123-8caab9c5d3c0",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "非视觉设计",
+      "category_l3": "工业设计",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "工业设计"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "工业设计专业本科或者研究生学历，名校和国外留学背景优先。",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "跨文化的用户洞察能力",
+        "全球化设计趋势、设计语言和品类创新机会的研究能力",
+        "设计表达能力",
+        "比例、尺寸、人机工程、质感、设计目的等敏感判断力",
+        "中英文读写表达能力",
+        "设计呈现能力",
+        "3D软件",
+        "平面设计软件",
+        "办公软件"
+      ],
+      "posted_at": "2026-11-19T17:36:36",
+      "first_seen_at": "2026-11-19T23:20:16.734594",
+      "last_seen_at": "2026-12-15T21:52:22.802268"
+    },
+    {
+      "id": 1158272,
+      "title": "UI/UE设计师(J11352)",
+      "company": "绿源集团控股",
+      "brand": "绿源集团控股",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://luyuan.zhiye.com/campus/detail?jobAdId=a010828b-2085-4bee-90e8-109365769c0e",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UX/交互设计师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "工业设计",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上，视觉传达、工业设计、数字媒体、人机交互等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Figma/Sketch/Axure等设计工具",
+        "嵌入式设备或App端的交互约束",
+        "用户研究基础",
+        "可用性测试"
+      ],
+      "posted_at": "2026-11-19T11:49:15",
+      "first_seen_at": "2026-11-19T23:20:16.734594",
+      "last_seen_at": "2026-12-15T21:52:22.802268"
+    },
+    {
+      "id": 1154733,
+      "title": "设计管理类（2027届校招）",
+      "company": "碧桂园集团",
+      "brand": "碧桂园集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://wecruit.hotjob.cn/SU5fe5ad319b0d78e6f422f6f8/pb/posDetail.html?postId=6afd6a8ae71196a618efc007&postType=campus",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "设计管理",
+      "category_l3": "设计总监/经理",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "工学",
+        "环境设计",
+        "产品设计"
+      ],
+      "graduation_requirement": "设计管理类（2027届校招）",
+      "major_requirement": "建筑设计、城市规划、环境设计、产品设计等专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-18T17:06:17",
+      "first_seen_at": "2026-11-19T01:49:22.334886",
+      "last_seen_at": "2026-12-12T06:49:06.229202"
+    },
+    {
+      "id": 1151101,
+      "title": "2027校招-服装设计(J10299)",
+      "company": "国泰华盛",
+      "brand": "国泰华盛",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2X2vcB1I6jk92UaAmA1tTZut.ico",
+      "company_tags": [],
+      "url": "https://gths.zhiye.com/campus/detail?jobAdId=491aae7d-8667-423a-be33-d1de8257b436",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "设计",
+      "subcategory": "非视觉设计",
+      "category_l3": "服装/纺织设计",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "艺术学"
+      ],
+      "graduation_requirement": "2027校招-服装设计(J10299)",
+      "major_requirement": "服装设计相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "服装设计专业知识",
+        "PS",
+        "AI",
+        "英语四级",
+        "市场敏锐度",
+        "时尚穿搭眼光"
+      ],
+      "posted_at": "2026-11-17T08:57:49",
+      "first_seen_at": "2026-11-17T23:43:50.185762",
+      "last_seen_at": "2026-12-15T21:28:39.514184"
+    }
+  ]
+}
